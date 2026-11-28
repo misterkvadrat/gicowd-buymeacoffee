@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>Gicowd / Buy me a coffee</title><link rel="stylesheet" href="./style.css?v=3"><link rel="stylesheet" href="./coffee.css?v=3"></head>
+<body><div class="ambient" aria-hidden="true"><div id="field"><div class="glow"></div></div></div>
+<header><div class="breadcrumbs"><a class="brand" href="https://tools.gicowd.cyou/">gicowd<span> / coffee</span></a></div><button id="lang" class="textbutton" type="button" aria-label="Switch language">EN</button></header>
+<main><section class="panel coffee">
+<div class="coffee-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6.5 6.5 0 0 1-13 0V8Zm13 1h2a3 3 0 0 1 0 6h-2M3 21h16M8 3v2m5-2v2"/></svg><div><h1>Buy me a coffee</h1><p data-ru="Поддержи развитие Gicowd Tools." data-en="Support the development of Gicowd Tools.">Поддержи развитие Gicowd Tools.</p></div></div>
+<div class="payment-layout">
+<nav class="asset-list" aria-label="Cryptocurrency">
+<button class="asset" type="button" data-asset="usdt" aria-pressed="true"><span class="coin usdt">₮</span><span><b>USDT</b><small data-ru="5 сетей" data-en="5 networks">5 сетей</small></span><span class="chevron">›</span></button>
+<button class="asset" type="button" data-asset="btc" aria-pressed="false"><span class="coin btc">₿</span><span><b>Bitcoin</b><small>BTC</small></span><span class="chevron">›</span></button>
+<button class="asset" type="button" data-asset="eth" aria-pressed="false"><span class="coin eth"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 7 10-7 4-7-4zm0 16 7-4-7 8-7-8z" fill="currentColor"/></svg></span><span><b>Ethereum</b><small>ETH</small></span><span class="chevron">›</span></button>
+<button class="asset" type="button" data-asset="sol" aria-pressed="false"><span class="coin sol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h15l-3 4H3zm-3 5h15l3 4H6zm3 5h15l-3 4H3z" fill="currentColor"/></svg></span><span><b>Solana</b><small>SOL</small></span><span class="chevron">›</span></button>
+<button class="asset" type="button" data-asset="trx" aria-pressed="false"><span class="coin trx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 3 15 3 3 5-12 11zm0 0 10 9 5-6m-5 6-4 10m4-10 8-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span><span><b>Tron</b><small>TRX</small></span><span class="chevron">›</span></button>
+<button class="asset" type="button" data-asset="bybit" aria-pressed="false"><span class="coin bybit">B</span><span><b>Bybit</b><small>USDT · UID</small></span><span class="chevron">›</span></button>
+</nav>
+<div class="payment-detail">
+<div class="detail-heading"><h2 id="asset-title">USDT</h2><span id="asset-ticker">Tether</span></div>
+<div class="network-line"><label id="network-label" for="network" data-ru="Сеть" data-en="Network">Сеть</label><select id="network"><option value="trc20">TRON · TRC20</option><option value="erc20">Ethereum · ERC20</option><option value="bep20">BNB Smart Chain · BEP20</option><option value="ton">TON</option><option value="sol">Solana · SPL</option></select><span id="fixed-network" hidden></span></div>
+<div class="address-slot"><div id="text-view"><span class="address-label" id="address-label">Адрес кошелька</span><code id="wallet-address">TJp3shsHqETxGkbL3UeApNE8TX36kB3G3i</code><p id="wallet-note">USDT только в сети TRON (TRC20).</p></div><div id="qr-view" hidden><img id="wallet-qr" src="./qr/usdt-trc20.png" alt="QR" width="144" height="144"></div></div>
+<div class="wallet-actions"><button class="primary" type="button" id="copy-address"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="0"/><path d="M16 8V4H4v12h4"/></svg><span id="copy-label">Копировать</span></button><button class="outline" type="button" id="toggle-qr" aria-pressed="false" aria-controls="text-view qr-view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h3v3h-3zm4 4h3v3h-3z"/></svg><span id="qr-label">QR</span></button></div>
+</div></div>
+<div class="coffee-foot"><a href="https://tools.gicowd.cyou/" data-ru="← К инструментам" data-en="← Back to tools">← К инструментам</a><span id="status" role="status" aria-live="polite"></span></div>
+</section></main><script defer src="./ambient.js?v=3"></script><script defer src="./coffee.js?v=3"></script></body></html>
